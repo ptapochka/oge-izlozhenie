@@ -7,12 +7,67 @@
 <meta name="description" content="Тренажёр для подготовки к изложению ОГЭ по русскому языку">
 <title>Изложение ОГЭ — тренажёр</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.telegram-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 22px;
+  padding: 10px 17px;
+  border: 1px solid #f0dce4;
+  border-radius: 999px;
+  background: #faeaf0;
+  color: #a65375;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+.telegram-banner:hover {
+  background: #f5dce6;
+  transform: translateY(-1px);
+}
+.telegram-banner:focus-visible {
+  outline: 3px solid #c47b98;
+  outline-offset: 3px;
+}
+.telegram-banner .telegram-icon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #e9c5d4;
+  font-size: 14px;
+}
+@media (max-width: 520px) {
+  .telegram-banner {
+    width: 100%;
+    justify-content: flex-start;
+    border-radius: 14px;
+    font-size: 13px;
+    padding: 10px 13px;
+  }
+}
+</style>
 </head>
 <body>
 <div class="wrap">
 <header>
   <div class="brand"><div class="logo">🐈</div><div><h1>Изложение ОГЭ</h1><div class="sub">Тренажёр для подготовки к экзамену</div></div></div>
 </header>
+<a class="telegram-banner" href="https://t.me/russegesh" target="_blank" rel="noopener noreferrer">
+  <span class="telegram-icon" aria-hidden="true">➤</span>
+  <span>Больше материалов для подготовки — в моём Telegram</span>
+  <span aria-hidden="true">↗</span>
+</a>
 <main id="catalogView">
   <section class="hero card">
     <div><div class="eyebrow">Тренируйся в своём темпе</div><h2 class="hero-title">Два прослушивания.<br><span id="breakText">Пять минут</span> на подготовку.</h2><p class="muted">Выбери изложение, внимательно прослушай текст и потренируйся писать самостоятельно.</p></div>
