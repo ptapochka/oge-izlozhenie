@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7eef1">
+<meta name="description" content="Тренажёр для подготовки к изложению ОГЭ по русскому языку">
+<title>Изложение ОГЭ — тренажёр</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><div class="logo">🐈</div><div><h1>Изложение ОГЭ</h1><div class="sub">Тренажёр для подготовки к экзамену</div></div></div>
+</header>
+<main id="catalogView">
+  <section class="hero card">
+    <div><div class="eyebrow">Тренируйся в своём темпе</div><h2 class="hero-title">Два прослушивания.<br><span id="breakText">Пять минут</span> на подготовку.</h2><p class="muted">Выбери изложение, внимательно прослушай текст и потренируйся писать самостоятельно.</p></div>
+    <div class="hero-art" aria-hidden="true">🎧 📚 🐾</div>
+  </section>
+  <div class="catalog-head"><div><h2>Каталог изложений</h2><div class="sub">Выбери задание для тренировки</div></div><span class="stage" id="countLabel">0 заданий</span></div>
+  <div class="grid" id="catalog"></div>
+</main>
+<main id="trainingView" class="hidden">
+  <button class="back" id="backCatalog">← К каталогу</button>
+  <section class="card">
+    <div class="topline"><span class="stage" id="lessonNum">Изложение</span><span class="muted" id="stepLabel">Этап 1 из 3</span></div>
+    <h2 id="lessonTitle">Название изложения</h2>
+    <div class="steps"><div class="step active" id="s1">① Первое<br>прослушивание</div><div class="step" id="s2">② Подготовка</div><div class="step" id="s3">③ Второе<br>прослушивание</div></div>
+    <div class="player">
+      <div class="big-icon" id="stageIcon">🎧</div>
+      <div class="eyebrow" id="stageName">Первое прослушивание</div>
+      <div class="clock" id="clock">00:00</div>
+      <div class="progress"><span id="bar"></span></div>
+      <p class="hint" id="stageHint">Нажми кнопку, чтобы начать прослушивание.</p>
+      <div class="controls">
+        <button class="primary" id="startBtn">▶ Начать прослушивание</button>
+        <button class="secondary hidden" id="resumeBtn">▶ Продолжить</button>
+      </div>
+    </div>
+    <div class="notice">Совет: во время паузы вспомни микротемы, составь план и подумай, какие детали важно сохранить.</div>
+    <div class="row"><span class="muted small">После второго прослушивания можно переходить к письменной работе.</span><button class="ghost hidden" id="finishBtn">Завершить</button></div>
+  </section>
+</main>
+<footer>Учебный проект · Тренажёр изложения ОГЭ</footer>
+</div>
+<audio id="audio" preload="metadata"></audio>
+<script src="config.js"></script>
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+</body></html>
